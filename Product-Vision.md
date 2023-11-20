@@ -38,6 +38,8 @@ Although the concepts outlined in the Solution allow for some creative potential
 
 - **Combining chat with form interactions**: Integrating a chat experience with traditional content and forms has the potential to get weird. Although we've got an idea of how it might work from the user flows, we'll have to see how it feels in browser. If needed, we can fall back on a more clear delineation between "chat mode" and "browse mode."
 
+- **"Ask me anything" search: Because we're not using actual AI (yet), we'll have to come up with some logic for what to show based on various free text user input, including fall back option when the input is not clear. Let's not over complicate it. Start with determining some keyword mapping that will bring up the various sections.
+
 - **LinkedIn Profile API**: The authentication aspect is key to personalization and social proof, but it still represents a third-party dependency that could eat up time if we run into problems. We can rely on traditional social share options if the API proves to be tricky.
 
 ## No-gos
