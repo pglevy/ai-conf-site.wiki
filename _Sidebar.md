@@ -1,6 +1,6 @@
 - [Home](https://github.com/pglevy/ai-conf-site/wiki)
 - [[Product Vision|Product-Vision]]
 - [[User Flow|User-Flow]]
-- User Stories
+- [[User Stories|User-Stories]]
 - [[Visual Guidance|Visual-Guidance]]
 - [[Prototype|Prototype]]
