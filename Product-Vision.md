@@ -28,17 +28,17 @@ Registering for a free event can result in a low-commitment level for the potent
 
 _How much time we want to spend and how that constrains the solution_
 
-Given the timeline, resources, and budget we have for this project, the appetite is 1 week. That's not a deadline. It simply means we expect to launch whatever a 1-week version of the site looks like with a two-person team working on it exclusively for that time period.
+Given the timeline, resources, and budget we have for this project, the appetite is 2 weeks. That's not a deadline. It simply means we expect to launch whatever a 2-week version of the site looks like with a two-person team working on it exclusively for that time period.
 
 ## Rabbit holes
 
 _Details about the solution worth calling out to avoid problems_
 
-Although the concepts outlined in the Solution allow for some creative potential and sophisticated interaction, we have to keep the 1-week appetite in mind. All we really need for registration to a free event is an email address. So keep an eye for these potential rabbit holes:
+Although the concepts outlined in the Solution allow for some creative potential and sophisticated interaction, we have to keep the appetite in mind. All we really need for registration to a free event is an email address. So keep an eye for these potential rabbit holes:
 
 - **Combining chat with form interactions**: Integrating a chat experience with traditional content and forms has the potential to get weird. Although we've got an idea of how it might work from the user flows, we'll have to see how it feels in browser. If needed, we can fall back on a more clear delineation between "chat mode" and "browse mode."
 
-- **"Ask me anything" search: Because we're not using actual AI (yet), we'll have to come up with some logic for what to show based on various free text user input, including fall back option when the input is not clear. Let's not over complicate it. Start with determining some keyword mapping that will bring up the various sections.
+- **"Ask me anything" search**: Because we're not using actual AI (yet), we'll have to come up with some logic for what to show based on various free text user input, including fall back option when the input is not clear. Let's not over complicate it. Start with determining some keyword mapping that will bring up the various sections.
 
 - **LinkedIn Profile API**: The authentication aspect is key to personalization and social proof, but it still represents a third-party dependency that could eat up time if we run into problems. We can rely on traditional social share options if the API proves to be tricky.
 
