@@ -4,4 +4,4 @@
 - [User Flows](#): Happy-path interactions in low-resolution to clarify vision and build alignment. 
 - [User Stories](#): Skeleton of development work tracking with a couple examples as GitHub Issues and Milestones in this repo.
 - [Visual Guidance](#): High-level visual design direction that provides a starting point and some inspiration with some room for further refinement.
-- [Prototype](#): Key screens built using HTML and CSS to further illustrate design intent
+- [[Prototype|Prototype]]: Key screens built using HTML and CSS to further illustrate design intent.
