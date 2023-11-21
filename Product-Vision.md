@@ -24,6 +24,8 @@ Asking for too much personal information too soon on a web form can feel intrusi
 
 Registering for a free event can result in a low-commitment level for the potential attendee. Maybe they put it on their calendar, but they didn't have to ask their boss or spend any money, so when the day of the event arrives you may end up with more no-shows than you otherwise would at a paid event. Building on the value of having people authenticate with their LinkedIn profile, we can unlock further interactions to establish some social accountability by having people share their registration completion or give permission to list them as attendees. But it doesn't all have to be about authentication; by including the option for +1s, we can lower the barrier to "attendance referrals" by deferring the need for each individual to register up front.
 
+![Key screens of solution concept](https://user-images.githubusercontent.com/5177337/284744579-79a85894-ad1b-4227-9dd3-ec7b78b14459.png)
+
 ## Appetite
 
 _How much time we want to spend and how that constrains the solution_
